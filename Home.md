@@ -73,5 +73,7 @@
 
 ### UI
 
+- [Awesome CSS Frameworks](https://github.com/troxler/awesome-css-frameworks?tab=readme-ov-file#material-design): Library of CSS Frameworks
+- [Awesome React Frameworks](https://prismic.io/blog/react-component-libraries): Library of React Frameworks
 - [Godly](https://godly.website/): Library of websites for inspiration for UI UX
 - [Next.js Boilerplate](https://github.com/hadrysm/nextjs-boilerplate?tab=readme-ov-file): Enterprise solutions with Jest, CI, UI testing, Husky, and more
