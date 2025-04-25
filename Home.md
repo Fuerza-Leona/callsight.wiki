@@ -58,7 +58,7 @@
 
 - [Standup Meetings](https://docs.google.com/spreadsheets/d/1MToHZSq8pq00Kane3qWjULI5Og3WC6Uol80mJq58NCE/edit?gid=0#gid=0)
 - [Sprint Review](https://www.canva.com/design/DAGj62ICE2s/ID2KSiQbGqn1b9lxVVrhvg/edit)
-- [Sprint Retrospective](https://www.figma.com/board/2XfhGm5xGmxGNKdazpBaEt/Callsight%3A-Retrospective-Sprint-2?node-id=0-1&p=f&t=MmdjqSf1PXvN0iLB-0)
+- [Sprint Retrospective](https://miro.com/app/board/uXjVI9uu4Zg=/?share_link_id=997682112601)
 
 ### Documentation
 
@@ -66,7 +66,7 @@
 
 ## Deployment
 
-- [Frontend](#deployment)
+- [Frontend](https://callsight.vercel.app/)
 - [Backend](https://callsight-api.onrender.com/)
 
 ## Reference Examples
