@@ -74,7 +74,7 @@ Steps taken to create our Callsight Organization:
    - Subscription ID: 791de7b2-5ae5-4bf8-c23e-4e68c68f246b
 4. Now, we can Sign In with our email with custom domain and access Teams and Outlook (wait for it to activate).
 
-## Getting started with Microsoft Auth
+## Register an App project
 
 Ideally, one would generate a Developer Tenant ID in the [Join the Microsoft 365 Developer Program](https://developer.microsoft.com/en-US/microsoft-365/dev-program) page. This would be necessary so we don't use our Production Tenant for development. We can dismiss this step.
 
@@ -89,8 +89,44 @@ Ideally, one would generate a Developer Tenant ID in the [Join the Microsoft 365
    - https://www.callsight.tech/
 4. Optionally, update Branding & properties for App, such as name, logo, url, etc.
 
-In order to get developing, the following reads are absolutely necessary:
+In order to get developing, the following reads are recommended:
 
 - [Understanding Authorization with Microsoft](https://learn.microsoft.com/en-us/graph/auth/auth-concepts)
 - [Get Access in behalf of a user](https://learn.microsoft.com/en-us/graph/auth-v2-user?tabs=http)
 - [Node.js Quickstart Sample](https://registeredapps.hosting.portal.azure.net/registeredapps/Content/1.0.3007.1217/Quickstarts/en/NodeWebAppQuickstartPage.html?clientOptimizations=undefined&l=en.en-us&trustedAuthority=https://entra.microsoft.com&shellVersion=undefined#how-the-sample-works). Also accesible in the Entra Admin Center.
+
+## Getting started with Microsoft Auth
+
+[Documentation](https://learn.microsoft.com/en-us/graph/auth/)
+
+Core parameters to use when registering a new application in Microsoft Entra Admin Center:
+
+- App ID: Identifier assigned by Microsoft Identity Platform
+- Redirect URI/URL: Endpoints specifically intended to receive responses from MIP. Should be specific endpoints, no wildcard, no parent. Just the exact URL.
+- Credential (password): Upload a certificate (public key) for verification with MIP. Only used when an app has a server-side where it can securely store an access token (private key). This way, Microsoft verifies our message's signature.
+
+Any "accessing in behalf of the user" has two factors:
+
+1. App's delegated permissions (scopes): Granted by a signed in user.
+2. User's permissions: Have enough permissions to access the resource, owner or roles.
+
+[Library of granular permissions](https://learn.microsoft.com/en-us/graph/permissions-reference)
+
+Access tokens are provided by the Microsoft Identity Platform. They are JWT tokens. To manage them, it is recommended to use the Microsoft Authentication Library. For example, for Node.js.
+
+Microsoft's auth code flows follows the [OAuth 2.0 authorization code grant flow](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-auth-code-flow). We can avoid running it manually by using the MSAL library.
+
+[Step by step](https://learn.microsoft.com/en-us/graph/auth-v2-user?tabs=http#step-1-request-authorization)
+
+1. Use signed-in user to get permissions and code
+2. Use code and permissions to get access and refresh token
+3. Use access token to authenticate with Microsoft Graph API
+4. Use refresh token to renew access token
+
+- I should use `common` tenant value to ensure compatibility with all MS account types.
+- Redirect URI provided must match one that's been configured when registering app.
+- `scope=offline_access` is used to obtain a refresh token.
+- [Overview of permissions that can be granted](https://learn.microsoft.com/en-us/graph/permissions-overview?tabs=http)
+
+[Best practices for using Microsoft Teams Graph API](https://learn.microsoft.com/en-us/graph/best-practices-graph-permission)
+
