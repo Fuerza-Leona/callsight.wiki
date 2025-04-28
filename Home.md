@@ -2,13 +2,17 @@
 
 ## Table of Contents
 
-- [Team Resources](#team)
+- [Deployment](#deployment)
 - [Resources](#resources)
-- [Planning Documents](#planning-documents)
+- [Sprint 0](#sprint-0)
 - [Sprint 1](#sprint-1)
 - [Sprint 2](#sprint-2)
 - [Reference Examples](#reference-examples)
-- [UI Resources](#ui-resources)
+
+## Deployment
+
+- [Frontend](https://callsight.vercel.app/)
+- [Backend](https://callsight-api.onrender.com/)
 
 ## Resources
 
@@ -39,6 +43,8 @@
 
 ## Sprint 1
 
+24-03-2025 a 05-04-2025
+
 ### Rituals
 
 - [Standup Meetings](https://docs.google.com/spreadsheets/d/1MToHZSq8pq00Kane3qWjULI5Og3WC6Uol80mJq58NCE/edit?gid=0#gid=0)
@@ -47,12 +53,15 @@
 
 ### Documentation
 
+- [Sprint 1 Report](https://docs.google.com/document/d/125n5dEC_4DvGEaUFkEWe5gQGAZ1THz0nCchuVhe1Agc/edit?usp=sharing)
 - [Testing Plan](https://docs.google.com/document/d/1ayl6gUUWBUgnTLovoTLYlzXrQBc3DwgL/edit)
 - [Technical Roadmap](https://docs.google.com/document/d/1nrML8OoGd8HmKiruQjk0rfdUigBb78AGQUYT6CUdJiI/edit?tab=t.0)
 - [Code Review Template](https://docs.google.com/spreadsheets/d/1gpCtCSDPqPEkEm7akmK1fWMpt8O51NyeSq8nSEuvxtg/edit?gid=0#gid=0)
 - [Usability Test](https://docs.google.com/document/d/1SPM_28I-XTzjuI2Kc50Ift5Y7uULMIaf/edit)
 
 ## Sprint 2
+
+07-04-2025 a 27-04-2025
 
 ### Rituals
 
@@ -62,12 +71,11 @@
 
 ### Documentation
 
+- [Sprint 2 Report](https://docs.google.com/document/d/13vtSIqNuaA9xPmaV6sA6Q2UJjJRKgad_/edit)
+- [Database ER](https://docs.google.com/document/d/1xNgl70WZegufyTwgb8FnLxDGWeny3Dqi3_0ae2TY-us/edit?tab=t.0)
+- [Database Table Info](https://docs.google.com/spreadsheets/d/1zAot_WboM5uC6CraBjbu8f_EDx0tv0UX/edit?usp=sharing&ouid=106027546067489720176&rtpof=true&sd=true)
 - [Testing Plan](https://miro.com/app/board/uXjVI_AGPAU=/?share_link_id=872870318206)
-
-## Deployment
-
-- [Frontend](https://callsight.vercel.app/)
-- [Backend](https://callsight-api.onrender.com/)
+- [Planned vs Completed Work Graph](https://docs.google.com/spreadsheets/d/1JND2-7X30rJu5FkwQ_-Qpgb5BLkKE8BmZRVNM0PhKQk/edit?usp=sharing)
 
 ## Reference Examples
 
