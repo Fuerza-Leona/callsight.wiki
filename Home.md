@@ -31,6 +31,7 @@
 ### Documentation
 
 - [Code Review Template](https://docs.google.com/spreadsheets/d/1gpCtCSDPqPEkEm7akmK1fWMpt8O51NyeSq8nSEuvxtg/edit?gid=0#gid=0)
+- [Roadmap Técnico](https://tecmx.sharepoint.com/:x:/r/sites/TC3004ByTC3005BFJ2025/_layouts/15/Doc.aspx?sourcedoc=%7B82076C18-E4D6-4946-B0F3-AB5228B55B39%7D&file=RoadMapT%25u00e9cnico.xlsx&action=default&mobileredirect=true)
 
 ## Sprint 0
 
