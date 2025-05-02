@@ -57,7 +57,7 @@
 ### Documentation
 
 - [Report S1](https://docs.google.com/document/d/125n5dEC_4DvGEaUFkEWe5gQGAZ1THz0nCchuVhe1Agc/edit?usp=sharing)
-- [Test Plan S1](https://docs.google.com/document/d/1ayl6gUUWBUgnTLovoTLYlzXrQBc3DwgL/edit)
+- [Testing Plan S1](https://docs.google.com/document/d/1ayl6gUUWBUgnTLovoTLYlzXrQBc3DwgL/edit)
 - [Code Review Template](https://docs.google.com/spreadsheets/d/1gpCtCSDPqPEkEm7akmK1fWMpt8O51NyeSq8nSEuvxtg/edit?gid=0#gid=0)
 - [Usability Test](https://docs.google.com/document/d/1SPM_28I-XTzjuI2Kc50Ift5Y7uULMIaf/edit)
 
@@ -74,8 +74,8 @@
 ### Documentation
 
 - [Report S2](https://docs.google.com/document/d/13vtSIqNuaA9xPmaV6sA6Q2UJjJRKgad_/edit)
-- [Test Plan S2](https://miro.com/app/board/uXjVI_AGPAU=/?share_link_id=872870318206)
-- [Test Report S2](https://hackmd.io/i5VFPpHNQBWtu1IDCKGWXg)
+- [Testing Plan S2](https://miro.com/app/board/uXjVI_AGPAU=/?share_link_id=872870318206)
+- [Testing Report S2](https://hackmd.io/i5VFPpHNQBWtu1IDCKGWXg)
 - [DB ER](https://docs.google.com/document/d/1xNgl70WZegufyTwgb8FnLxDGWeny3Dqi3_0ae2TY-us/edit?tab=t.0)
 - [DB Table Data](https://docs.google.com/spreadsheets/d/1zAot_WboM5uC6CraBjbu8f_EDx0tv0UX/edit?usp=sharing&ouid=106027546067489720176&rtpof=true&sd=true)
 - [Velocity Chart](https://docs.google.com/spreadsheets/d/1JND2-7X30rJu5FkwQ_-Qpgb5BLkKE8BmZRVNM0PhKQk/edit?usp=sharing)
@@ -92,7 +92,7 @@
 
 ### Documentation
 
-- [Test Plan S3](https://www.figma.com/board/JycZHrpfxpkbJvtIciKCA5/Callsight-Test-Plan?node-id=0-1&p=f&t=tpoC9UeDlesWIxkY-0)
+- [Testing Plan S3](https://www.figma.com/board/JycZHrpfxpkbJvtIciKCA5/Callsight-Test-Plan?node-id=0-1&p=f&t=tpoC9UeDlesWIxkY-0)
 
 ## Reference Examples
 
