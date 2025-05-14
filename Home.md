@@ -88,7 +88,7 @@
 
 - Standup Meetings
 - Sprint Review
-- Sprint Retrospective
+- [Sprint Retrospective](https://www.figma.com/board/b7k1OiydbtkkAZTDsDO1Ji/Callsight-Retrospective-S3?t=es4yT00VHfEDvCOC-1)
 
 ### Documentation
 
