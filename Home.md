@@ -86,8 +86,8 @@
 
 ### Rituals
 
-- Standup Meetings
-- Sprint Review
+- [Standup Meetings](https://docs.google.com/spreadsheets/d/1MToHZSq8pq00Kane3qWjULI5Og3WC6Uol80mJq58NCE)
+- [Sprint Review](https://www.canva.com/design/DAGncXtIHSY/XLW3sacldQBXD4yICQGvqQ)
 - [Sprint Retrospective](https://www.figma.com/board/b7k1OiydbtkkAZTDsDO1Ji/Callsight-Retrospective-S3?t=es4yT00VHfEDvCOC-1)
 
 ### Documentation
