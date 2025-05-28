@@ -1,4 +1,4 @@
-# Organization Setup
+# Microsoft Integration
 
 ## Why Setup an Organization?
 
@@ -84,18 +84,18 @@ Ideally, one would generate a Developer Tenant ID in the [Join the Microsoft 365
    - Application ID: 51ac005f-dd72-4740-90c8-6856c223ec77
    - Object ID: 823cda3f-0d3a-42b7-844c-d405af39704d
 3. Following the same instructions, configure a URI accepted destinations after a user signs in. This means that this list of URI's are allowed to obtain the sign in tokens. Add the URIs and select only Access Tokens. [More info on OAuth2.0 grant flow](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-implicit-grant-flow?WT.mc_id=Portal-Microsoft_AAD_RegisteredApps). [More info on redirect URIs](https://learn.microsoft.com/en-us/entra/identity-platform/reply-url). Good practice would be a designated route, like `/auth-response`, but this is good for now.
-   - https://callsight.vercel.app/
-   - http://localhost:3000/
-   - https://www.callsight.tech/
-4. Optionally, update Branding & properties for App, such as name, logo, url, etc.
+   - https://callsight.tech
+   - https://staging.callsight.tech
+   - http://localhost:3000
+1. Optionally, update Branding & properties for App, such as name, logo, url, etc.
 
 In order to get developing, the following reads are recommended:
 
 - [Understanding Authorization with Microsoft](https://learn.microsoft.com/en-us/graph/auth/auth-concepts)
 - [Get Access in behalf of a user](https://learn.microsoft.com/en-us/graph/auth-v2-user?tabs=http)
-- [Node.js Quickstart Sample](https://registeredapps.hosting.portal.azure.net/registeredapps/Content/1.0.3007.1217/Quickstarts/en/NodeWebAppQuickstartPage.html?clientOptimizations=undefined&l=en.en-us&trustedAuthority=https://entra.microsoft.com&shellVersion=undefined#how-the-sample-works). Also accesible in the Entra Admin Center.
+- [Quickstart Sample](https://developer.microsoft.com/en-us/graph/quick-start). Doesn't use MSAL but it's still good to check out.
 
-## Getting started with Microsoft Auth
+## Overview of Microsoft Graph API Auth
 
 [Documentation](https://learn.microsoft.com/en-us/graph/auth/)
 
@@ -129,4 +129,10 @@ Microsoft's auth code flows follows the [OAuth 2.0 authorization code grant flow
 - [Overview of permissions that can be granted](https://learn.microsoft.com/en-us/graph/permissions-overview?tabs=http)
 
 [Best practices for using Microsoft Teams Graph API](https://learn.microsoft.com/en-us/graph/best-practices-graph-permission)
+
+## Getting started with MSAL's Python SDK
+
+[Documentation](https://learn.microsoft.com/en-us/entra/msal/python/)
+
+[Permissions required to access Recordings and Transcripts APIs](https://www.youtube.com/watch?v=YHVMERrV8Hw)
 
